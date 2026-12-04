@@ -146,7 +146,6 @@ export class CN_model_vacancy extends CN_base_model {
               });
             } else {
               const response = await CN_modal_confirm.create_and_open({
-                title: "Please Confirm",
                 message: (
                   events.length == events_to_delete.length ?
                   `Would you like to delete the ${events.length} ${vacancies} you have selected?` :
