@@ -111,8 +111,8 @@ export class CN_history_participant extends classes.CN_history_participant {
                 }`,
                 description:
                   `An appointment scheduled for this time has ${
-                    "cancelled" == row.outcome ?  "been cancelled" :
-                    row.assignment_id ?  `been met.\nDuring the call the participant was ${row.outcome}` :
+                    "cancelled" == row.outcome ? "been cancelled" :
+                    row.assignment_id ? `been met.\nDuring the call the participant was ${row.outcome}` :
                     "not yet been met"
                   }.`,
               });
