@@ -412,7 +412,6 @@ class CN_element_script_control extends CN_element_card {
         <span name="reason"></span>.
       </div>
     `));
-    this.constructor.hide(body_el);
 
     return el;
   }
